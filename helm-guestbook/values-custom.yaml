@@ -1,0 +1,4 @@
+# Custom values file to ovveride existing values.yaml file
+
+
+replicaCount: 3
